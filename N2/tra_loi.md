@@ -4,14 +4,9 @@
 1024:71.2px
 1280:71.2px
 ## Bề rộng nhỏ nhất (từ 768 px, kéo dần bằng chế độ thiết bị) mà ba khối nằm gọn một hàng, và vì sao số đó khác 768.
-Đặt thử flex-basis: 50%ở khối 768 px thì mỗi dòng chỉ có 1 thẻ , rộng 736 px.
-Giải thích thích. Danh sách .tour-listrộng 768 - 32 = 736 px, nên 50% là 368 px.
-- Hai thẻ và khoảng cách cần thiết 368 + 16 + 368 = 752 px, lớn hơn 736 px, nên gắn thẻ thứ hai xuống dòng. Vì flex-growbằng 1, mỗi thẻ giãn ra hết dòng.
-
-## Đối chiếu: 168 px ở 390 px, 113.6 px ở 768 px, 72 px ở 1024 px.
-|Bảo toàn hình|Số thẻ mỗi dòng| Bề rộng thẻ|
-|---|---|---|
-|390 px|1|358 px|
-768 px|2|360 px
-1024 px|4|236 px
-1280 px|4|300 px
+Chiều rộng nhỏ nhất để ba khối nằm trong một hàng
+807 px (làm trên Chrome, Linux). Ở 806 px, menu vẫn nằm ở hàng thứ hai.
+Số này khác 768 vì flex-wrap xuống dòng theo nội dung rộng, không theo điểm ngắt. Một hàng cần thiết:
+Tên: khoảng 92,6 px Ô tìm sân: khoảng 357,7 px Menu (cách nhau 1rem): khoảng 292,1 px Hai khoảng cách của .site-header: 32 px đệm trái và phải: 32 px
+Tổng khoảng 806,4 px, cần ít nhất 807 px. Ở 768 px chưa đủ chỗ nên menu xuống dòng.
+Điểm ngắt 768 px chỉ quyết định khi nào thay đổi theo chiều ngang, còn việc làm vừa phải một hàng hay không phụ thuộc vào nội dung.
